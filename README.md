@@ -149,4 +149,4 @@ py -3.8 -m PyInstaller --noconfirm --clean "MK-71 Keyboard.spec"
 
 - Telegram: https://t.me/mk4u71
 - GitHub: https://github.com/Mk4u-Me
-- Email: Mk4ume@proton.me
+- Email: mustakim4ume@gmail.com
