@@ -364,8 +364,8 @@ body.about {
 }
 .about-photo {
   position: relative;
-  align-self: stretch;
-  min-height: 240px;
+  align-self: start;
+  aspect-ratio: 3 / 4;
   border: 2px solid #b9dcff;
   border-radius: 16px;
   overflow: hidden;
