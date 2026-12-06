@@ -138,9 +138,9 @@ py -3.8 -m PyInstaller --noconfirm --clean "MK-71 Keyboard.spec"
 
 ## লাইসেন্স ও কৃতজ্ঞতা
 
-- **License: GNU GPL v3.0** — PyQt5 (GPLv3) দিয়ে তৈরি, তাই সোর্সও একই লাইসেন্সে।
-  GitHub-এ রেপো বানানোর সময় **Add file → Create new file → `LICENSE` → Choose a
-  license template → GNU General Public License v3.0** বেছে নিন, নিখুঁত টেক্সট বসে যাবে।
+- **License: Proprietary — all rights reserved.** সাইটের লেখা, ছবি, ডকুমেন্ট ও
+  ডাউনলোড করা অ্যাপ কারও অনুমতি ছাড়া কপি বা পুনঃপ্রকাশ করা যাবে না। সোর্স কোড
+  আলাদা প্রাইভেট রিপোজিটরিতে রাখা। বিস্তারিত `LICENSE` ফাইলে।
 - ফন্ট: **Noto Sans Bengali** (SIL Open Font License 1.1 — `mk71/assets/fonts/OFL.txt`)
 - প্যাকেজিং: PyInstaller · টুলকিট: Qt 5 / PyQt5
 - ধন্যবাদ: Avro ও Bijoy লেআউটের ধারণা, এবং যাঁরা বাগ রিপোর্ট করেছেন।
